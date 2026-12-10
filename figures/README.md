@@ -35,7 +35,7 @@ blobtools view --remote./Cmic_BTK/
 
 ### Figure 4
 
-*Cyphastrea microphthalma* mitochondrial genome assembly and annotation based on the mitochondrial genome available through GenBank as a single-contig of the *Cyphastrea microphthalma* assembly (https://www.ncbi.nlm.nih.gov/nuccore/JBMGOP000000000).
+*Cyphastrea microphthalma* mitochondrial genome assembly and annotation based on the mitochondrial genome available through GenBank as a single-contig ```CM182515.1``` of the *Cyphastrea microphthalma* assembly [CM182515.1](https://www.ncbi.nlm.nih.gov/nuccore/CM182515.1/).
 
 ### Figure 5 
 
