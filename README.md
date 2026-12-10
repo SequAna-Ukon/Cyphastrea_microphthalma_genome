@@ -8,13 +8,9 @@ This repository contains the scripts, genome assembly, annotation files, and fig
 
 ## Data availability
 
-All raw data are available under NCBI BioProject **PRJNA1190223**:
+All raw data are available under NCBI BioProject [**PRJNA1190223**](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1190223)
 
-https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1190223
-
-The genome assembly has been deposited in DDBJ/ENA/GenBank under accession **JBMGOP000000000**:
-
-https://www.ncbi.nlm.nih.gov/nuccore/JBMGOP000000000
+The genome assembly has been deposited in DDBJ/ENA/GenBank under accession [**JBMGOP000000000**](https://www.ncbi.nlm.nih.gov/nuccore/JBMGOP000000000)
 
 ## Scripts
 
