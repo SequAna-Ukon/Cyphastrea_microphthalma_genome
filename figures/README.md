@@ -12,7 +12,7 @@ Cladogram based on a simple species tree generated with the NCBI ETE v3.1.3 tool
 
 Genome size estimation plot based on k-mer distribution (k = 21)
 
-- **Processed data:** [`Cmic_Kmer/`](./Cmic_Kmer/)
+- **Processed data:** [`Cmic_Kmer/`](./Cmic_kmer/)
 - **Principal files:** `Cmic_Illu_FastK_histogram.tabula`, and `Cmic_kmerpairs_L100.smu` 
 - **Visualization:**  GenomeScope 2.0 and sumdgeplot v0.4.0
 
