@@ -1,0 +1,30 @@
+category	parent	value
+Root		681218052
+Simple Repeats	Root	93536
+Low Complexity	Root	13890
+Interspersed Repeats	Root	1662985
+Satellites	Root	385
+Unclassified	Interspersed Repeats	1055038
+Rolling-circles	Interspersed Repeats	5838
+DNA transposons	Interspersed Repeats	243946
+Retroelements	Interspersed Repeats	358163
+hobo-Activator	DNA transposons	12498
+Tc1-IS630-Pogo	DNA transposons	11158
+MULE-MuDR	DNA transposons	318
+PiggyBac	DNA transposons	524
+Tourist/Harbinger	DNA transposons	10788
+Other (Mirage, P-element, Transib)	DNA transposons	1072
+LINEs	Retroelements	111852
+Penelope	Retroelements	2437
+LTR elements	Retroelements	233260
+SINEs	Retroelements	10614
+CRE/SLACS	LINEs	1703
+L2/CR1/Rex	CRE/SLACS	53997
+R1/LOA/Jockey	CRE/SLACS	342
+R2/R4/NeSL	CRE/SLACS	984
+L1/CIN4	CRE/SLACS	387
+RTE/Bov-B	CRE/SLACS	4933
+BEL/Pao	LTR elements	8250
+Ty1/Copia	LTR elements	574
+Gypsy/DIRS1	LTR elements	54572
+Retroviral	Gypsy/DIRS1	843
