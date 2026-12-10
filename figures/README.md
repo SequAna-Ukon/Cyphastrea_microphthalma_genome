@@ -37,6 +37,10 @@ blobtools view --remote./Cmic_BTK/
 
 *Cyphastrea microphthalma* mitochondrial genome assembly and annotation based on the mitochondrial genome available through GenBank as a single-contig ```CM182515.1``` of the *Cyphastrea microphthalma* assembly [CM182515.1](https://www.ncbi.nlm.nih.gov/nuccore/CM182515.1/).
 
+- **Processed data:** [../Genomic_Data/annotation/Cmic_mito.gff3](../Genomic_Data/annotation/Cmic_mito.gff3)
+- **Principal files:** `Cmic_mito.gff3` 
+- **Visualization:**  [Proksee](https://proksee.ca/) web service. 
+
 ### Figure 5 
 
 Summary of the abundance and classification of repetitive elements identified in the *Cyphastrea microphthalma* genome assembly.
