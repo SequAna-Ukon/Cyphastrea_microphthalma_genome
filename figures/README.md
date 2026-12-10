@@ -35,7 +35,7 @@ blobtools view --remote./Cmic_BTK/
 
 ### Figure 4
 
-*Cyphastrea microphthalma* mitochondrial genome assembly and annotation based on the mitochondrial genome available through GenBank as a single-contig ```CM182515.1``` of the *Cyphastrea microphthalma* assembly [CM182515.1](https://www.ncbi.nlm.nih.gov/nuccore/CM182515.1/).
+*Cyphastrea microphthalma* mitochondrial genome assembly and annotation based on the mitochondrial genome available through GenBank as a single contig ```CM182515.1``` of the *Cyphastrea microphthalma* assembly [CM182515.1](https://www.ncbi.nlm.nih.gov/nuccore/CM182515.1/).
 
 - **Processed data:** [../Genomic_Data/annotation/Cmic_mito.gff3](../Genomic_Data/annotation/Cmic_mito.gff3)
 - **Principal files:** `Cmic_mito.gff3` 
@@ -48,3 +48,6 @@ Summary of the abundance and classification of repetitive elements identified in
 - **Repeat annotations:** [../Genomic_Data/annotation/Cmic_V1_RE.gff.gz](../Genomic%20Data/annotation/Cmic_V1_RE.gff.gz)
 - **Analysis workflow:** [../06.repeats.sh](../06.repeats.sh)
 - **Software:** RepeatModeler, EDTA, and RepeatMasker.
+- **Processed data:** [`Cmic_RE/`](./Cmic_RE/)
+- **Principal files:** `Cmic_RE.tsv`
+- **Visualization:**  Plotly Express library in Python (Plotly Technologies Inc.).
