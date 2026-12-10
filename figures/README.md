@@ -4,7 +4,8 @@
 
 Cladogram based on a simple species tree generated with the NCBI ETE v3.1.3 toolkit based on published Hexacorallian genomes (see manuscript for corresponding references).
 
-- **Data source:** NCBI Taxonomy, accessed using ETE v3.1.3 toolkit.
+- **Processed data:** [`Cmic_ETE/`](./Cmic_ETE/)
+- **Principal files:** `taxonomy_IDs.txt`, and `Cmic_ETE_ncbi.newick`,
 - **Visualization:** ETE v3.1.3 toolkit
 
 ### Figure 2
