@@ -39,7 +39,7 @@ blobtools view --remote./Cmic_BTK/
 
 - **Processed data:** [../Genomic_Data/annotation/Cmic_mito.gff3](../Genomic_Data/annotation/Cmic_mito.gff3)
 - **Principal files:** `Cmic_mito.gff3` 
-- **Visualization:**  [Proksee](https://proksee.ca/) web service. 
+- **Visualization:**  [Proksee](https://proksee.ca/) web server. 
 
 ### Figure 5 
 
